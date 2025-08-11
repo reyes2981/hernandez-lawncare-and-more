@@ -1,0 +1,54 @@
+.navbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: 56px;
+  background: #181818;
+  border-bottom: 1px solid #2a2a2a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1.5rem;
+  z-index: 1000;
+  user-select: none;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+}
+
+.logo {
+  font-weight: 900;
+  font-size: 1.4rem;
+  letter-spacing: 0.2em;
+  color: #88b04b;
+  user-select: none;
+  cursor: default;
+}
+
+a {
+  color: #88b04b;
+  margin-left: 1.2rem;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+a:hover,
+a:focus {
+  background-color: #88b04b;
+  color: #121212;
+  outline: none;
+}
+
+.active {
+  background-color: #a5c35e;
+  color: #121212;
+  font-weight: 900;
+}
+
+/* existing styles here */
+
+.scrolled {
+  background: #2a2a2a;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.7);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}

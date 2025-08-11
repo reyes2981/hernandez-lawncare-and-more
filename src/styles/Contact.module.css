@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+
+.main {
+  max-width: 480px;
+  margin: 120px auto 3rem;
+  padding: 0 1rem;
+  font-family: 'Inter', system-ui, sans-serif;
+  color: #e6e6e6;
+  user-select: none;
+}
+
+h1 {
+  text-align: center;
+  font-weight: 900;
+  font-size: 2.8rem;
+  margin-bottom: 2rem;
+  color: #f2f2f2;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #a3b862;
+  user-select: text;
+}
+
+input,
+textarea {
+  margin-top: 0.4rem;
+  padding: 0.8rem 1rem;
+  border-radius: 6px;
+  border: 2px solid #88b04b;
+  background: #121212;
+  color: #e6e6e6;
+  font-size: 1rem;
+  font-family: 'Inter', system-ui, sans-serif;
+  transition: border-color 0.3s ease;
+  resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #a5c35e;
+  box-shadow: 0 0 8px #a5c35eaa;
+}
+
+.error {
+  color: #ff6b6b;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+  user-select: text;
+}
+
+.success {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #88b04b;
+  font-weight: 700;
+  user-select: text;
+}
+
+.submitBtn {
+  background: linear-gradient(90deg, #88b04b 0%, #a5c35e 100%);
+  border: none;
+  padding: 1rem 2.4rem;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #121212;
+  border-radius: 48px;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease, transform 0.2s ease;
+  width: 100%;
+  max-width: 320px;
+  margin: 0 auto;
+  display: block;
+  box-shadow: 0 6px 14px rgba(136, 176, 75, 0.4);
+  user-select: none;
+}
+
+.submitBtn:hover,
+.submitBtn:focus {
+  box-shadow: 0 10px 20px rgba(136, 176, 75, 0.65);
+  outline: none;
+  transform: translateY(-2px);
+}
+
+.submitBtn:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 10px rgba(136, 176, 75, 0.35);
+}
+
+@media (min-width: 600px) {
+  .main {
+    margin-top: 140px;
+    padding: 0 2rem 4rem;
+  }
+  h1 {
+    font-size: 3.5rem;
+  }
+}
